@@ -1,7 +1,7 @@
 # Smart-Elevator-Control-ER-Diagram
 
 ## About the ER Diagram
-Smart Elevator Control is a database design for LiftGrid Systems
+Smart Elevator Control is a database design
 built to manage intelligent elevator operations across
 multi-building commercial complexes in India. It structures data
 to handle buildings, floors, elevators, ride requests, dispatch
